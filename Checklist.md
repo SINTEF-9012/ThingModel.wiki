@@ -7,9 +7,9 @@
 
 #### ◻ Is the connexion working ?
 
-#### ◻ Is the things are registered ?
+#### ◻ Are the things registered ?
 
-#### ◻ Is it objects are valid ?
+#### ◻ Are the objects valid ?
   * ◻ Are the objects valid regarding their type definitions
    * The server check the validity of things by default
 
