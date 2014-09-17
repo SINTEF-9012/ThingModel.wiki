@@ -18,4 +18,4 @@
  * /:name/history
  * /:name/infos
  * /:name/clear
-
+ * /:name/load/:timestamp
