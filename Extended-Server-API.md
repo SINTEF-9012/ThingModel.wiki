@@ -14,8 +14,8 @@
 ## REST API
 
  * /
- * /get/:name
  * /create/:name
- * /clear/:name
- * /history/:name
+ * /:name/history
+ * /:name/infos
+ * /:name/clear
 
