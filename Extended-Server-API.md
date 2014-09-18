@@ -15,8 +15,8 @@
 ## REST API
 
  * /
- * /create/:name?name&description
- * /:name/history?precision
- * /:name/infos
- * /:name/clear
- * /:name/load/:timestamp
+ * /create/:endpoint?name&description
+ * /:endpoint/history?precision
+ * /:endpoint/infos
+ * /:endpoint/clear
+ * /:endoint/load/:timestamp
