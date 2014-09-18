@@ -8,14 +8,15 @@
 ## Websocket server answers
 
  * live
+ * pause
  * :timestamp:
  * error message
 
 ## REST API
 
  * /
- * /create/:name
- * /:name/history
+ * /create/:name?name&description
+ * /:name/history?precision
  * /:name/infos
  * /:name/clear
  * /:name/load/:timestamp
