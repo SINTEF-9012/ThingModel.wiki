@@ -19,7 +19,7 @@
  * /:endpoint/update?name&description
   * Update the name and the description
  * /:endpoint/history?precision
- * /:endpoint/infos
+ * /:endpoint/infos?timestamp
  * /:endpoint/clear
  * /:endoint/load/:timestamp
  * /:endpoint/delete
