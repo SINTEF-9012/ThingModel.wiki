@@ -14,7 +14,7 @@
 
 ## REST API
 
- * /
+ * /channels
  * /:endpoint/create?name&description
  * /:endpoint/update?name&description
   * Update the name and the description
