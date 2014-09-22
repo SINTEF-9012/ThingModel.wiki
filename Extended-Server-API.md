@@ -26,3 +26,8 @@
  * /:endpoint/delete
   * Hide the channel from the list, and it will not be loaded after the next server restart (doesn't really delete it instantly)
   * Create it again to cancel:-)
+
+## Websocket connection options
+
+ * ?readonly=true
+ * ?writeonly=true
