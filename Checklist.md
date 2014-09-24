@@ -13,6 +13,11 @@
   * ◻ Are the objects valid regarding their type definitions
    * The server check the validity of things by default
 
+#### ◻ Are you on live mode ?
+
+#### ◻ You are not you using the JVM version
+ * The big websockets messages are not working
+
 ## The things use the default type
 
 #### ◻ Is the type registered ?
